@@ -1,0 +1,10 @@
+```txt
+streamlit>=1.40.0
+moviepy>=2.1.1
+imageio>=2.36.0
+imageio-ffmpeg>=0.5.1
+numpy>=1.26.4
+Pillow>=10.4.0
+proglog>=0.1.10
+tqdm>=4.66.5
+```
